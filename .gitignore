@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output
+**/target/
+**/dist/
+
+# Local environment and IDE files
+.env
+.env.*
+!.env.example
+server/.env
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+*.log
